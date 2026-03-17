@@ -1,0 +1,1 @@
+import{_ as e,o as r,c as t,ag as l}from"./chunks/framework.BZohXCq9.js";const m=JSON.parse('{"title":"完整目录","description":"","frontmatter":{},"headers":[],"relativePath":"contents.md","filePath":"contents.md"}'),i={name:"contents.md"};function h(n,a,o,c,s,d){return r(),t("div",null,[...a[0]||(a[0]=[l("",17)])])}const f=e(i,[["render",h]]);export{m as __pageData,f as default};
